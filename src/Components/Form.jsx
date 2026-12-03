@@ -7,14 +7,14 @@ const Form = ({ item, onAddItems }) => {
 
   // receives item object
 
-  console.log(item);
+  // console.log(item);
   const handleSubmission = (e) => {
     e.preventDefault();
     if (!description) return;
     console.log(e.target);
     // Create Obj for information
     const newItem = { description, quantity, packed: false, id: Date.now() };
-    console.log(newItem);
+    // console.log(newItem);
     // reset the input
     setDescription(() => "");
     setQuantity(() => "1");
